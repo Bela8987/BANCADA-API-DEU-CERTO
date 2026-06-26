@@ -137,3 +137,4 @@ C:\Users\486068624\Documents\BancadaDigitalAPI\obj\Debug\net8.0\refint\BancadaDi
 C:\Users\486068624\Documents\BancadaDigitalAPI\obj\Debug\net8.0\BancadaDigitalAPI.pdb
 C:\Users\486068624\Documents\BancadaDigitalAPI\obj\Debug\net8.0\BancadaDigitalAPI.genruntimeconfig.cache
 C:\Users\486068624\Documents\BancadaDigitalAPI\obj\Debug\net8.0\ref\BancadaDigitalAPI.dll
+C:\Users\486068624\Documents\BancadaDigitalAPI\obj\Debug\net8.0\BancadaDigitalAPI.sourcelink.json
