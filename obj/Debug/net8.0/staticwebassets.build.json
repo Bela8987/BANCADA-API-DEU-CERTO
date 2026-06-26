@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "WX02roDyAVZ0Q1HmPh7zZaRE/156wVR6zAO4noUE6qs=",
+  "Source": "BancadaDigitalAPI",
+  "BasePath": "_content/BancadaDigitalAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BancadaDigitalAPI\\wwwroot",
+      "Source": "BancadaDigitalAPI",
+      "ContentRoot": "C:\\Users\\486068624\\Documents\\BancadaDigitalAPI\\wwwroot\\",
+      "BasePath": "_content/BancadaDigitalAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\486068624\\Documents\\BancadaDigitalAPI\\wwwroot\\index.html",
+      "SourceId": "BancadaDigitalAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\486068624\\Documents\\BancadaDigitalAPI\\wwwroot\\",
+      "BasePath": "_content/BancadaDigitalAPI",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}
